@@ -134,7 +134,22 @@
       "screenshotPath": "lineage/artifacts/gen_07_life_slingshot.png",
       "telemetryPath": "lineage/artifacts/gen_07_life_slingshot.telemetry.json",
       "updatedAt": "2026-12-19T15:11:25.629780+00:00"
+    },
+    "ecosystem:reflex": {
+      "genomeId": "gen_08_symbiosis_pulse",
+      "title": "Symbiosis Pulse",
+      "generation": 8,
+      "parentId": "gen_02_synapse_slingshot",
+      "fitness": 0.628093,
+      "viability": 1.0,
+      "deltaSkill": 1.269841,
+      "hEmergent": 0.664794,
+      "dNovelty": 0.046241,
+      "dHash": "0000000000000000",
+      "screenshotPath": "lineage/artifacts/gen_08_symbiosis_pulse.png",
+      "telemetryPath": "lineage/artifacts/gen_08_symbiosis_pulse.telemetry.json",
+      "updatedAt": "2026-12-19T15:12:10.152716+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:11:25.629780+00:00"
+  "updatedAt": "2026-12-19T15:12:10.152716+00:00"
 }
