@@ -44,7 +44,22 @@
       "screenshotPath": "lineage/artifacts/gen_01_metabolic_siphon.png",
       "telemetryPath": "lineage/artifacts/gen_01_metabolic_siphon.telemetry.json",
       "updatedAt": "2026-12-19T15:06:42.796219+00:00"
+    },
+    "physics:reflex": {
+      "genomeId": "gen_02_synapse_slingshot",
+      "title": "Synapse Slingshot",
+      "generation": 2,
+      "parentId": "gen_01_metabolic_siphon",
+      "fitness": 0.640155,
+      "viability": 1.0,
+      "deltaSkill": 2.029135,
+      "hEmergent": 0.600061,
+      "dNovelty": 0.071119,
+      "dHash": "0000080000002208",
+      "screenshotPath": "lineage/artifacts/gen_02_synapse_slingshot.png",
+      "telemetryPath": "lineage/artifacts/gen_02_synapse_slingshot.telemetry.json",
+      "updatedAt": "2026-12-19T15:07:30.160545+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:06:42.796219+00:00"
+  "updatedAt": "2026-12-19T15:07:30.160545+00:00"
 }
