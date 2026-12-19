@@ -29,7 +29,22 @@
       "screenshotPath": "lineage/artifacts/gen_000_seed.png",
       "telemetryPath": "lineage/artifacts/gen_000_seed.telemetry.json",
       "updatedAt": "2026-12-19T15:05:52.235947+00:00"
+    },
+    "ecosystem:tactical": {
+      "genomeId": "gen_01_metabolic_siphon",
+      "title": "Metabolic Siphon",
+      "generation": 1,
+      "parentId": "gen_000_seed",
+      "fitness": 0.427809,
+      "viability": 1.0,
+      "deltaSkill": 0.155556,
+      "hEmergent": 0.471864,
+      "dNovelty": 0.106116,
+      "dHash": "0008080808080808",
+      "screenshotPath": "lineage/artifacts/gen_01_metabolic_siphon.png",
+      "telemetryPath": "lineage/artifacts/gen_01_metabolic_siphon.telemetry.json",
+      "updatedAt": "2026-12-19T15:06:42.796219+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:05:52.235947+00:00"
+  "updatedAt": "2026-12-19T15:06:42.796219+00:00"
 }
