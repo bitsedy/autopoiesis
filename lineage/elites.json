@@ -149,7 +149,22 @@
       "screenshotPath": "lineage/artifacts/gen_08_symbiosis_pulse.png",
       "telemetryPath": "lineage/artifacts/gen_08_symbiosis_pulse.telemetry.json",
       "updatedAt": "2026-12-19T15:12:10.152716+00:00"
+    },
+    "hybrid:tactical": {
+      "genomeId": "gen_09_harmonic_magnet",
+      "title": "Harmonic Magnet",
+      "generation": 9,
+      "parentId": "gen_08_symbiosis_pulse",
+      "fitness": 0.653501,
+      "viability": 1.0,
+      "deltaSkill": 2.139702,
+      "hEmergent": 0.586306,
+      "dNovelty": 0.135028,
+      "dHash": "00a2828281828282",
+      "screenshotPath": "lineage/artifacts/gen_09_harmonic_magnet.png",
+      "telemetryPath": "lineage/artifacts/gen_09_harmonic_magnet.telemetry.json",
+      "updatedAt": "2026-12-19T15:12:51.216348+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:12:10.152716+00:00"
+  "updatedAt": "2026-12-19T15:12:51.216348+00:00"
 }
