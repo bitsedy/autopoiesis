@@ -164,7 +164,22 @@
       "screenshotPath": "lineage/artifacts/gen_09_harmonic_magnet.png",
       "telemetryPath": "lineage/artifacts/gen_09_harmonic_magnet.telemetry.json",
       "updatedAt": "2026-12-19T15:12:51.216348+00:00"
+    },
+    "hybrid:reflex": {
+      "genomeId": "gen_10_mitosis_automaton",
+      "title": "Mitosis Automaton",
+      "generation": 10,
+      "parentId": "gen_09_harmonic_magnet",
+      "fitness": 0.61336,
+      "viability": 1.0,
+      "deltaSkill": 0.779167,
+      "hEmergent": 0.645551,
+      "dNovelty": 0.191773,
+      "dHash": "00d13450b6925471",
+      "screenshotPath": "lineage/artifacts/gen_10_mitosis_automaton.png",
+      "telemetryPath": "lineage/artifacts/gen_10_mitosis_automaton.telemetry.json",
+      "updatedAt": "2026-12-19T15:13:35.600633+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:12:51.216348+00:00"
+  "updatedAt": "2026-12-19T15:13:35.600633+00:00"
 }
