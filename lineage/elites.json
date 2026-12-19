@@ -104,7 +104,22 @@
       "screenshotPath": "lineage/artifacts/gen_05_doppler_graph.png",
       "telemetryPath": "lineage/artifacts/gen_05_doppler_graph.telemetry.json",
       "updatedAt": "2026-12-19T15:09:33.400274+00:00"
+    },
+    "spatial:reflex": {
+      "genomeId": "gen_06_echo_bezier",
+      "title": "Echo Bezier",
+      "generation": 6,
+      "parentId": "gen_05_doppler_graph",
+      "fitness": 0.585131,
+      "viability": 1.0,
+      "deltaSkill": 0.888889,
+      "hEmergent": 0.602204,
+      "dNovelty": 0.07812,
+      "dHash": "0000400004800000",
+      "screenshotPath": "lineage/artifacts/gen_06_echo_bezier.png",
+      "telemetryPath": "lineage/artifacts/gen_06_echo_bezier.telemetry.json",
+      "updatedAt": "2026-12-19T15:10:43.316267+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:09:33.400274+00:00"
+  "updatedAt": "2026-12-19T15:10:43.316267+00:00"
 }
