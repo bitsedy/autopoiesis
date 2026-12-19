@@ -1,0 +1,35 @@
+{
+  "axes": {
+    "mechanicFamily": [
+      "physics",
+      "spatial",
+      "rhythm",
+      "puzzle",
+      "ecosystem",
+      "hybrid"
+    ],
+    "tempoClass": [
+      "contemplative",
+      "tactical",
+      "reflex"
+    ]
+  },
+  "cells": {
+    "spatial:tactical": {
+      "genomeId": "gen_000_seed",
+      "title": "Primordial Seeker",
+      "generation": 0,
+      "parentId": null,
+      "fitness": 0.596712,
+      "viability": 1.0,
+      "deltaSkill": -0.333333,
+      "hEmergent": 0.646842,
+      "dNovelty": 1.0,
+      "dHash": "a000001000000000",
+      "screenshotPath": "lineage/artifacts/gen_000_seed.png",
+      "telemetryPath": "lineage/artifacts/gen_000_seed.telemetry.json",
+      "updatedAt": "2026-12-19T15:05:52.235947+00:00"
+    }
+  },
+  "updatedAt": "2026-12-19T15:05:52.235947+00:00"
+}

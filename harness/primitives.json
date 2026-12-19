@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "domains": {
+    "physics": [
+      {
+        "id": "momentum_drift",
+        "name": "Momentum Drift",
+        "description": "Inertial velocity integration with directional thrust and velocity damping.",
+        "suggestedMechanicFamilies": ["physics", "spatial"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      },
+      {
+        "id": "target_attraction",
+        "name": "Target Attraction",
+        "description": "Inverse or proportional pull between the actor and objective entities on demand.",
+        "suggestedMechanicFamilies": ["physics", "spatial"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      },
+      {
+        "id": "gravity_well",
+        "name": "Gravity Well",
+        "description": "Radial inverse-square attraction or repulsion around point singularities.",
+        "suggestedMechanicFamilies": ["physics", "hybrid"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "elastic_ricochet",
+        "name": "Elastic Ricochet",
+        "description": "Momentum-conserving specular reflections off arena boundaries and bumpers.",
+        "suggestedMechanicFamilies": ["physics", "spatial"],
+        "suggestedTempoClasses": ["reflex", "tactical"]
+      },
+      {
+        "id": "orbital_slingshot",
+        "name": "Orbital Slingshot",
+        "description": "Tangential acceleration gained while swinging around an anchor pivot.",
+        "suggestedMechanicFamilies": ["physics", "rhythm"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      },
+      {
+        "id": "spring_tether",
+        "name": "Spring Tether",
+        "description": "Hooke-law elastic coupling connecting two or more moving nodes.",
+        "suggestedMechanicFamilies": ["physics", "puzzle"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "buoyancy_drag",
+        "name": "Buoyancy Drag",
+        "description": "Depth-dependent upward lift balanced against quadratic fluid resistance.",
+        "suggestedMechanicFamilies": ["physics", "ecosystem"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "magnetic_polarity",
+        "name": "Magnetic Polarity",
+        "description": "Switchable positive/negative charge that flips attraction into repulsion.",
+        "suggestedMechanicFamilies": ["physics", "puzzle"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      }
+    ],
+    "bio": [
+      {
+        "id": "chemotaxis_trail",
+        "name": "Chemotaxis Trail",
+        "description": "Entities deposit decaying scent fields that guide or deter nearby agents.",
+        "suggestedMechanicFamilies": ["ecosystem", "spatial"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "mitosis_split",
+        "name": "Mitosis Split",
+        "description": "Entities divide into smaller daughters upon reaching an energy threshold or impact.",
+        "suggestedMechanicFamilies": ["ecosystem", "hybrid"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      },
+      {
+        "id": "predator_flock",
+        "name": "Predator Flock",
+        "description": "Steering behaviors combining separation, alignment, cohesion, and pursuit.",
+        "suggestedMechanicFamilies": ["ecosystem", "spatial"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      },
+      {
+        "id": "symbiosis_shield",
+        "name": "Symbiosis Shield",
+        "description": "Mutualistic pairing where proximity heals or shields both host and satellite.",
+        "suggestedMechanicFamilies": ["ecosystem", "puzzle"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "metabolic_decay",
+        "name": "Metabolic Decay",
+        "description": "Continuous energy burn where exertion costs stamina replenished by foraging.",
+        "suggestedMechanicFamilies": ["ecosystem", "hybrid"],
+        "suggestedTempoClasses": ["tactical", "contemplative"]
+      },
+      {
+        "id": "spore_bloom",
+        "name": "Spore Bloom",
+        "description": "Timed burst dispersal of dormant seeds that activate after a maturation delay.",
+        "suggestedMechanicFamilies": ["ecosystem", "rhythm"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "neural_reflex",
+        "name": "Neural Reflex",
+        "description": "Thresholded stimulus-response firing with a brief refractory cooldown.",
+        "suggestedMechanicFamilies": ["ecosystem", "rhythm"],
+        "suggestedTempoClasses": ["reflex", "tactical"]
+      },
+      {
+        "id": "homeostasis_balance",
+        "name": "Homeostasis Balance",
+        "description": "Dual-bound survival where both starvation and toxicity above ceiling cause failure.",
+        "suggestedMechanicFamilies": ["ecosystem", "puzzle"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      }
+    ],
+    "audio": [
+      {
+        "id": "harmonic_pulse",
+        "name": "Harmonic Pulse",
+        "description": "Periodic phase-locked shockwaves radiating on integer subdivisions of a beat.",
+        "suggestedMechanicFamilies": ["rhythm", "spatial"],
+        "suggestedTempoClasses": ["reflex", "tactical"]
+      },
+      {
+        "id": "beat_quantize",
+        "name": "Beat Quantize",
+        "description": "Actions triggered inside narrow phase windows gain amplified impulse or multiplier.",
+        "suggestedMechanicFamilies": ["rhythm", "hybrid"],
+        "suggestedTempoClasses": ["reflex", "tactical"]
+      },
+      {
+        "id": "resonance_chain",
+        "name": "Resonance Chain",
+        "description": "Matched-frequency nodes amplify and propagate energy along tuned links.",
+        "suggestedMechanicFamilies": ["rhythm", "puzzle"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "doppler_sweep",
+        "name": "Doppler Sweep",
+        "description": "Relative approach speed shifts emission frequency and projectile danger radius.",
+        "suggestedMechanicFamilies": ["rhythm", "physics"],
+        "suggestedTempoClasses": ["reflex", "tactical"]
+      },
+      {
+        "id": "syncopated_gate",
+        "name": "Syncopated Gate",
+        "description": "Barriers alternate open/closed states on off-beat polyrhythmic intervals.",
+        "suggestedMechanicFamilies": ["rhythm", "spatial"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      },
+      {
+        "id": "phase_interference",
+        "name": "Phase Interference",
+        "description": "Overlapping waves create constructive boost zones and destructive dead zones.",
+        "suggestedMechanicFamilies": ["rhythm", "physics"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "echo_delay",
+        "name": "Echo Delay",
+        "description": "Past positions or actions replay as ghost echoes after a fixed tick delay.",
+        "suggestedMechanicFamilies": ["rhythm", "puzzle"],
+        "suggestedTempoClasses": ["tactical", "contemplative"]
+      },
+      {
+        "id": "crescendo_charge",
+        "name": "Crescendo Charge",
+        "description": "Sustained rhythmic hold builds amplitude until release unleashes a burst.",
+        "suggestedMechanicFamilies": ["rhythm", "hybrid"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      }
+    ],
+    "math": [
+      {
+        "id": "voronoi_territory",
+        "name": "Voronoi Territory",
+        "description": "Space partitioned by nearest-seed distance governing capture and safe zones.",
+        "suggestedMechanicFamilies": ["spatial", "puzzle"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "cellular_automata",
+        "name": "Cellular Automata",
+        "description": "Discrete grid neighbors update via local birth/survival rules each step.",
+        "suggestedMechanicFamilies": ["puzzle", "ecosystem"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "modular_wrap",
+        "name": "Modular Wrap",
+        "description": "Toroidal boundary topology where edges wrap seamlessly across axes.",
+        "suggestedMechanicFamilies": ["spatial", "hybrid"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      },
+      {
+        "id": "fibonacci_spiral",
+        "name": "Fibonacci Spiral",
+        "description": "Golden-angle phyllotaxis spawning patterns maximizing non-overlapping spread.",
+        "suggestedMechanicFamilies": ["spatial", "rhythm"],
+        "suggestedTempoClasses": ["reflex", "tactical"]
+      },
+      {
+        "id": "bezier_intercept",
+        "name": "Bezier Intercept",
+        "description": "Curved parametric trajectories controlled by shifting anchor points.",
+        "suggestedMechanicFamilies": ["spatial", "physics"],
+        "suggestedTempoClasses": ["tactical", "contemplative"]
+      },
+      {
+        "id": "graph_traversal",
+        "name": "Graph Traversal",
+        "description": "Discrete node-edge network routing with weighted or toggling edge capacities.",
+        "suggestedMechanicFamilies": ["puzzle", "spatial"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "parity_flip",
+        "name": "Parity Flip",
+        "description": "Binary state inversion across adjacent tiles or polarity-matched actors.",
+        "suggestedMechanicFamilies": ["puzzle", "hybrid"],
+        "suggestedTempoClasses": ["contemplative", "tactical"]
+      },
+      {
+        "id": "convex_enclosure",
+        "name": "Convex Enclosure",
+        "description": "Loop closing or polygon containment that captures targets inside the boundary.",
+        "suggestedMechanicFamilies": ["spatial", "puzzle"],
+        "suggestedTempoClasses": ["tactical", "reflex"]
+      }
+    ]
+  }
+}
