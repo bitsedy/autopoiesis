@@ -59,7 +59,22 @@
       "screenshotPath": "lineage/artifacts/gen_02_synapse_slingshot.png",
       "telemetryPath": "lineage/artifacts/gen_02_synapse_slingshot.telemetry.json",
       "updatedAt": "2026-12-19T15:07:30.160545+00:00"
+    },
+    "puzzle:tactical": {
+      "genomeId": "gen_03_voronoi_orbit",
+      "title": "Voronoi Orbit",
+      "generation": 3,
+      "parentId": "gen_02_synapse_slingshot",
+      "fitness": 0.634067,
+      "viability": 1.0,
+      "deltaSkill": 1.171717,
+      "hEmergent": 0.548039,
+      "dNovelty": 0.236282,
+      "dHash": "00d2b29292929292",
+      "screenshotPath": "lineage/artifacts/gen_03_voronoi_orbit.png",
+      "telemetryPath": "lineage/artifacts/gen_03_voronoi_orbit.telemetry.json",
+      "updatedAt": "2026-12-19T15:08:14.065168+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:07:30.160545+00:00"
+  "updatedAt": "2026-12-19T15:08:14.065168+00:00"
 }
