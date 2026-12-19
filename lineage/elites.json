@@ -89,7 +89,22 @@
       "screenshotPath": "lineage/artifacts/gen_04_phyllotaxis_bloom.png",
       "telemetryPath": "lineage/artifacts/gen_04_phyllotaxis_bloom.telemetry.json",
       "updatedAt": "2026-12-19T15:08:55.189796+00:00"
+    },
+    "rhythm:tactical": {
+      "genomeId": "gen_05_doppler_graph",
+      "title": "Doppler Graph",
+      "generation": 5,
+      "parentId": "gen_04_phyllotaxis_bloom",
+      "fitness": 0.637361,
+      "viability": 1.0,
+      "deltaSkill": 2.026931,
+      "hEmergent": 0.565318,
+      "dNovelty": 0.101768,
+      "dHash": "0000080808080800",
+      "screenshotPath": "lineage/artifacts/gen_05_doppler_graph.png",
+      "telemetryPath": "lineage/artifacts/gen_05_doppler_graph.telemetry.json",
+      "updatedAt": "2026-12-19T15:09:33.400274+00:00"
     }
   },
-  "updatedAt": "2026-12-19T15:08:55.189796+00:00"
+  "updatedAt": "2026-12-19T15:09:33.400274+00:00"
 }
